@@ -346,9 +346,48 @@ body::before {
   border-color: var(--accent-color);
 }
 
-.tag-drink {
-  color: #2c5d7c;               /* Subtle slate blue for table-safe drinks */
+/* Color variants for Food & Drink tags (Game-Friendly reuses .game-tag green) */
+.tag-warning {
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.tag-alcoholic {
+  color: #a8420c;               /* Burnt orange pulled from the Eat Roll Play logo */
+  border-color: #a8420c;
+}
+
+.tag-nonalcoholic {
+  color: #2c5d7c;               /* Slate blue for coffee, tea, and soft drinks */
   border-color: #2c5d7c;
+}
+
+/* Clean, compact list layout for Beer, Cider, Coffee, Tea, and Soft Drinks */
+.drink-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+  margin-top: 0.35rem;
+  color: var(--text-muted);
+  font-size: 0.925rem;
+}
+
+/* Subtle note box at the bottom of the Coffee, Tea & Soft Drinks section */
+.section-note {
+  margin-top: 1.25rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--border-color);
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.4rem 1.5rem;
+}
+
+.section-note strong {
+  color: var(--text-main);
 }
 
 /* Ensures empty category sections collapse cleanly when filtered out */

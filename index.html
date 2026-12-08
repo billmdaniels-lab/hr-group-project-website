@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Eat Roll Play — Food &amp; Drink Menu</title>
   <!-- Bumped to ?v=4 so desktop browsers pull the new tag colors right away -->
-  <link rel="stylesheet" href="css/menu.css?v=4">
+  <link rel="stylesheet" href="css/menu.css?v=5">
 </head>
 <body>
 
@@ -34,17 +34,18 @@
       <p class="menu-hours">Open Tuesday–Sunday &bull; 11am – 12am</p>
     </header>
 
-    <!-- Filter Buttons: Placed above sections so they always stay visible -->
-    <div class="filter-bar" role="group" aria-label="Filter menu items by game friendliness">
+<!-- Filter Buttons: Separates food by game-friendliness and drinks by alcoholic status -->
+    <div class="filter-bar" role="group" aria-label="Filter menu items">
       <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All Items</button>
       <button type="button" class="filter-btn" data-filter="game-friendly" aria-pressed="false">🛡️ Game-Friendly</button>
       <button type="button" class="filter-btn" data-filter="not-game-friendly" aria-pressed="false">⚠️ Not Game-Friendly</button>
-      <button type="button" class="filter-btn" data-filter="table-safe" aria-pressed="false">🥤 Table-Safe Drinks</button>
+      <button type="button" class="filter-btn" data-filter="alcoholic" aria-pressed="false">🍸 Alcoholic</button>
+      <button type="button" class="filter-btn" data-filter="non-alcoholic" aria-pressed="false">☕ Non-Alcoholic</button>
     </div>
 
-    <!-- Live item count (data-singular/plural tells filter.js to say "items" instead of "games") -->
+    <!-- Live item count (24 food cards + 14 drink cards = 38 total) -->
     <p id="filter-status" class="filter-status" data-singular="item" data-plural="items" aria-live="polite">
-      Showing all 27 items
+      Showing all 38 items
     </p>
 
     <!-- ====================================================================
@@ -368,67 +369,261 @@
       </div>
     </section>
 
-    <!-- ====================================================================
-         SECTION 4: DRINKS
+ <!-- ====================================================================
+         SECTION 4: COCKTAILS
          ==================================================================== -->
-    <section class="menu-section" aria-labelledby="drinks-heading">
-      <h2 id="drinks-heading" class="section-title">Drinks</h2>
+    <section class="menu-section" aria-labelledby="cocktails-heading">
+      <h2 id="cocktails-heading" class="section-title">Cocktails</h2>
 
       <div class="menu-grid">
-        <article class="menu-item" data-tags="table-safe">
+        <article class="menu-item" data-tags="game-friendly alcoholic">
           <div class="game-header">
-            <h3 class="item-title">Draft Beer &amp; Cider Flights</h3>
+            <h3 class="item-title">BalbaSOUR</h3>
             <div class="game-tags">
-              <span class="game-tag tag-drink">🥤 Table-Safe</span>
+              <span class="game-tag">🛡️ Game-Friendly</span>
+              <span class="game-tag tag-alcoholic">🍸 Alcoholic</span>
             </div>
           </div>
           <p class="item-description">
-            Four 5 oz pours in a recessed wooden paddle.
+            Tokyo Tea made with Midori.
           </p>
         </article>
 
-        <article class="menu-item" data-tags="table-safe">
+        <article class="menu-item" data-tags="game-friendly alcoholic">
           <div class="game-header">
-            <h3 class="item-title">House Sodas &amp; Mocktails</h3>
+            <h3 class="item-title">Frosteon</h3>
             <div class="game-tags">
-              <span class="game-tag tag-drink">🥤 Table-Safe</span>
+              <span class="game-tag">🛡️ Game-Friendly</span>
+              <span class="game-tag tag-alcoholic">🍸 Alcoholic</span>
             </div>
           </div>
           <p class="item-description">
-            Mana Potion (blueberry lavender lemonade), Health Potion (strawberry basil fizz), and Stamina Brew (cold brew with vanilla cream).
+            Frostbite Tequila made with tequila, blue curaçao liqueur, white crème de cacao liqueur, and cream.
           </p>
         </article>
 
-        <article class="menu-item" data-tags="table-safe">
+        <article class="menu-item" data-tags="game-friendly alcoholic">
           <div class="game-header">
-            <h3 class="item-title">Hot Teas &amp; Espresso</h3>
+            <h3 class="item-title">Hauntress</h3>
             <div class="game-tags">
-              <span class="game-tag tag-drink">🥤 Table-Safe</span>
+              <span class="game-tag">🛡️ Game-Friendly</span>
+              <span class="game-tag tag-alcoholic">🍸 Alcoholic</span>
             </div>
           </div>
           <p class="item-description">
-            Served in wide-base mugs.
+            Purple People Eater made with vodka, blue curaçao, sweet and sour mix, grenadine, and cranberry juice.
           </p>
+        </article>
+
+        <article class="menu-item" data-tags="game-friendly alcoholic">
+          <div class="game-header">
+            <h3 class="item-title">Vampire’s Kiss</h3>
+            <div class="game-tags">
+              <span class="game-tag">🛡️ Game-Friendly</span>
+              <span class="game-tag tag-alcoholic">🍸 Alcoholic</span>
+            </div>
+          </div>
+          <p class="item-description">
+            Raspberry vodka, grenadine, cranberry juice, and black raspberry liqueur.
+          </p>
+        </article>
+
+        <article class="menu-item" data-tags="game-friendly alcoholic">
+          <div class="game-header">
+            <h3 class="item-title">Fairy/Pixie Dust</h3>
+            <div class="game-tags">
+              <span class="game-tag">🛡️ Game-Friendly</span>
+              <span class="game-tag tag-alcoholic">🍸 Alcoholic</span>
+            </div>
+          </div>
+          <p class="item-description">
+            Midnight Martini made with gin, Cointreau, lemon juice, vermouth, absinthe, and crème de violette.
+          </p>
+        </article>
+
+        <article class="menu-item" data-tags="game-friendly alcoholic">
+          <div class="game-header">
+            <h3 class="item-title">Elixir of Life</h3>
+            <div class="game-tags">
+              <span class="game-tag">🛡️ Game-Friendly</span>
+              <span class="game-tag tag-alcoholic">🍸 Alcoholic</span>
+            </div>
+          </div>
+          <p class="item-description">
+            Sakura Martini made with gin, sake, maraschino liqueur, and saline.
+          </p>
+        </article>
+
+        <article class="menu-item" data-tags="game-friendly alcoholic">
+          <div class="game-header">
+            <h3 class="item-title">Energy Strike</h3>
+            <div class="game-tags">
+              <span class="game-tag">🛡️ Game-Friendly</span>
+              <span class="game-tag tag-alcoholic">🍸 Alcoholic</span>
+            </div>
+          </div>
+          <p class="item-description">
+            Lazarus made with vodka, cognac, coffee liqueur, and espresso.
+          </p>
+        </article>
+
+        <article class="menu-item" data-tags="game-friendly alcoholic">
+          <div class="game-header">
+            <h3 class="item-title">Classic Cocktails</h3>
+            <div class="game-tags">
+              <span class="game-tag">🛡️ Game-Friendly</span>
+              <span class="game-tag tag-alcoholic">🍸 Alcoholic</span>
+            </div>
+          </div>
+          <ul class="drink-list">
+            <li>Mojito</li>
+            <li>Old Fashioned</li>
+          </ul>
         </article>
       </div>
     </section>
 
-    <!-- Bottom Legend: Matches the Game Guide on boardgames.html -->
+    <!-- ====================================================================
+         SECTION 5: BEER & CIDER
+         ==================================================================== -->
+    <section class="menu-section" aria-labelledby="beer-heading">
+      <h2 id="beer-heading" class="section-title">Beer &amp; Cider</h2>
+
+      <div class="menu-grid">
+        <article class="menu-item" data-tags="game-friendly alcoholic">
+          <div class="game-header">
+            <h3 class="item-title">Beer</h3>
+            <div class="game-tags">
+              <span class="game-tag">🛡️ Game-Friendly</span>
+              <span class="game-tag tag-alcoholic">🍸 Alcoholic</span>
+            </div>
+          </div>
+          <ul class="drink-list">
+            <li>Corona</li>
+            <li>Heineken</li>
+            <li>Blue Moon</li>
+            <li>Guinness</li>
+          </ul>
+        </article>
+
+        <article class="menu-item" data-tags="game-friendly alcoholic">
+          <div class="game-header">
+            <h3 class="item-title">Cider</h3>
+            <div class="game-tags">
+              <span class="game-tag">🛡️ Game-Friendly</span>
+              <span class="game-tag tag-alcoholic">🍸 Alcoholic</span>
+            </div>
+          </div>
+          <ul class="drink-list">
+            <li>Strongbow</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6: COFFEE, TEA & SOFT DRINKS
+         ==================================================================== -->
+    <section class="menu-section" aria-labelledby="nonalc-heading">
+      <h2 id="nonalc-heading" class="section-title">Coffee, Tea &amp; Soft Drinks</h2>
+
+      <div class="menu-grid">
+        <article class="menu-item" data-tags="game-friendly non-alcoholic">
+          <div class="game-header">
+            <h3 class="item-title">Coffee</h3>
+            <div class="game-tags">
+              <span class="game-tag">🛡️ Game-Friendly</span>
+              <span class="game-tag tag-nonalcoholic">☕ Non-Alcoholic</span>
+            </div>
+          </div>
+          <ul class="drink-list">
+            <li>Espresso*</li>
+            <li>Americano*</li>
+            <li>Latte*</li>
+            <li>Cappuccino*</li>
+            <li>Cold Brew</li>
+          </ul>
+        </article>
+
+        <article class="menu-item" data-tags="game-friendly non-alcoholic">
+          <div class="game-header">
+            <h3 class="item-title">Tea</h3>
+            <div class="game-tags">
+              <span class="game-tag">🛡️ Game-Friendly</span>
+              <span class="game-tag tag-nonalcoholic">☕ Non-Alcoholic</span>
+            </div>
+          </div>
+          <ul class="drink-list">
+            <li>Karak Cha</li>
+            <li>Masala Cha</li>
+            <li>Matcha*</li>
+            <li>Green Tea</li>
+            <li>Earl Grey</li>
+            <li>London Fog</li>
+            <li>Ginger</li>
+            <li>Orange Pekoe</li>
+            <li>Chamomile</li>
+          </ul>
+        </article>
+
+        <article class="menu-item" data-tags="game-friendly non-alcoholic">
+          <div class="game-header">
+            <h3 class="item-title">Other</h3>
+            <div class="game-tags">
+              <span class="game-tag">🛡️ Game-Friendly</span>
+              <span class="game-tag tag-nonalcoholic">☕ Non-Alcoholic</span>
+            </div>
+          </div>
+          <ul class="drink-list">
+            <li>Chai Latte*</li>
+            <li>Hot Chocolate</li>
+            <li>White Hot Chocolate</li>
+          </ul>
+        </article>
+
+        <article class="menu-item" data-tags="game-friendly non-alcoholic">
+          <div class="game-header">
+            <h3 class="item-title">Soft Drinks</h3>
+            <div class="game-tags">
+              <span class="game-tag">🛡️ Game-Friendly</span>
+              <span class="game-tag tag-nonalcoholic">☕ Non-Alcoholic</span>
+            </div>
+          </div>
+          <ul class="drink-list">
+            <li>Coca-Cola</li>
+            <li>Canada Dry</li>
+            <li>Sprite</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Stays attached to this section so it hides automatically when filtering by Alcoholic -->
+      <div class="section-note">
+        <span><strong>Flavour Syrups:</strong> Vanilla, Caramel, Chocolate</span>
+        <span><em>* Available hot or iced</em></span>
+      </div>
+    </section>
+
+    <!-- Bottom Legend: Uses the standard 4-column desktop / 2-column mobile grid -->
     <section class="game-legend" aria-labelledby="food-legend-heading">
       <h2 id="food-legend-heading" class="legend-title">Menu Guide</h2>
 
-      <ul class="legend-grid legend-grid-3">
+      <ul class="legend-grid">
         <li class="legend-item">
           <strong>🛡️ Game-Friendly</strong>
-          Clean fingers, fork-friendly &amp; safe for cards
+          Clean fingers, fork-friendly &amp; table-safe drinks
         </li>
         <li class="legend-item">
           <strong>⚠️ Not Game-Friendly</strong>
           Two-handed &amp; saucy — best eaten between rounds
         </li>
         <li class="legend-item">
-          <strong>🥤 Table-Safe Drinks</strong>
-          Sturdy glassware &amp; paddles built for game tables
+          <strong>🍸 Alcoholic</strong>
+          Signature cocktails, classics, beer &amp; cider
+        </li>
+        <li class="legend-item">
+          <strong>☕ Non-Alcoholic</strong>
+          Coffee, tea, hot drinks &amp; soft drinks
         </li>
       </ul>
     </section>
